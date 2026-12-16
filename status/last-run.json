@@ -1,1 +1,1 @@
-{"bucket": "https://huggingface.co/buckets/milleleaf/world-flights", "day": "2026-12-13", "built": "2026-12-14T21:30:35+00:00", "counts": {"days": 62, "aircraft": 4303340, "points": 6129789300}, "removed_from_bucket": 0}
+{"bucket": "https://huggingface.co/buckets/milleleaf/world-flights", "day": "2026-12-14", "built": "2026-12-16T00:42:30+00:00", "counts": {"days": 63, "aircraft": 4359866, "points": 6218567133}, "removed_from_bucket": 0}
